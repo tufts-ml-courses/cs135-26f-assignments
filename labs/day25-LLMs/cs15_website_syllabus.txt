@@ -1,0 +1,515 @@
+Intro to Machine Learning <https://www.cs.tufts.edu/cs/135/2026f/>
+
+
+  Intro to Machine Learning <https://www.cs.tufts.edu/cs/135/2026f/>
+
+Tufts University | CS 135 | Fall 2026
+
+  * Syllabus <https://www.cs.tufts.edu/cs/135/2026f/index.html>
+  * Sched. <https://www.cs.tufts.edu/cs/135/2026f/schedule.html>
+  * Assignments <https://www.cs.tufts.edu/cs/135/2026f/assignments.html>
+  * Office Hours <https://www.cs.tufts.edu/cs/135/2026f/office_hours.html>
+  * Resources <https://www.cs.tufts.edu/cs/135/2026f/resources.html>
+
+
+  Syllabus
+
+------------------------------------------------------------------------
+CS 135: Introduction to Machine Learning (Intro ML)
+Dept. of Computer Science, Tufts University
+Course Website: https://www.cs.tufts.edu/cs/135/2026f/ <https://
+www.cs.tufts.edu/cs/135/2026f/>
+Instructor: Chris Magnano (office: JCC 449), Assistant Teaching
+Professor of Computer Science
+Grad TAs: Tanushree Burman · Angie Zhu
+Class Meetings for Fall 2026:
+
+      * Tue and Thu 9:00-10:15am in Barnum-Dana LL08
+
+Have questions? Need help?
+
+      * Get rapid online help via Piazza <https://piazza.com/tufts/
+        fall2026/cs135> discussion forum (enrolled students only)
+      * Get in-person help at regular Office Hours <https://
+        www.cs.tufts.edu/cs/135/2026f/office_hours.html>
+      * For personal issues, make a private post on Piazza (visible to
+        Instructors and you only) or email the instructors:
+        harry.bendekgey(AT)tufts.edu and christopher.Magnano(AT)tufts.edu.
+
+Quick Links: [Prereqs] <#prerequisites> [In Class] <#inclass>
+[Homeworks] <#outofclass> [Collaboration Policy] <#collaboration> [Late
+Work Policy] <#latework> [Grading Rubric] <#grading>
+
+
+    Course Overview
+
+*WHAT*: How can a machine learn from data or experience to improve
+performance at a given task? How can a machine achieve performance that
+generalizes well to new situations? These are the fundamental questions
+of machine learning, a growing field of knowledge that combines
+techniques from computer science, optimization, linear algebra, and
+statistics.
+
+This course will introduce you to machine learning and provide you with
+the conceptual framework and numerical programming skills to approach
+problems from a machine learning perspective. The course consists of 5
+units, each ~2 weeks long:
+
+  * Unit 1: Regression with linear and neighbor methods
+  * Unit 2: Classification with linear and neighbor methods
+  * Unit 3: Neural networks
+  * Unit 4: Trees and ensembles
+  * Unit 5: Unsupervised Learning
+
+The focus of this class is /supervised/ machine learning. Machine
+learning is a broad field, and we will only be able to provide a brief
+taste of some parts of ML: Unit 3 introduces /deep learning/, and Unit 5
+introduces /unsupervised learning/. To explore these topics more deeply,
+and topics we are unable to cover at all in this course such as /
+reinforcement learning/, check out other courses offered <https://
+www.cs.tufts.edu/cs/135/2026f/resources.html#related-courses> by Tufts
+Computer Science.
+
+*HOW*: We will explore several aspects of each core idea: intuitive
+conceptual understanding, mathematical analysis, in-depth software
+implementation, and practical deployment using existing libraries.
+
+Week-after-week, students will do the following
+
+  * Complete assigned readings to gain a first introduction to key concepts
+  * Attend in-class live sessions that summarize ideas and make connections
+  * Complete in-class labs which allow you to explore new concepts
+  * Attend office hours to get questions answered
+  * Complete homeworks to build both conceptual and practical skills
+  * Complete open-ended practical projects -- often organized like a
+    contest -- to demonstrate mastery.
+
+*WHY*: Our goal is to prepare you to effectively apply machine learning
+methods to problems that might arise in "the real world" -- in industry,
+medicine, education, and beyond.
+
+
+    Objectives
+
+After completing this course, students will be able to:
+
+  * Identify relevant real-world problems as instances of canonical
+    machine learning problems (e.g. classification, regression,
+    dimensionality reduction, etc.)
+  * Design and implement an effective solution to a regression, binary
+    classification, or multi-class classification problem, using
+    available open-source libraries when appropriate and writing from-
+    scatch code when necessary.
+  * Compare and contrast appropriate evaluation metrics for supervised
+    learning predictive tasks (such as confusion matrices, receiver
+    operating curves, precision-recall curves).
+  * Design and implement effective strategies for preprocessing data
+    representations, partitioning data into training and heldout sets,
+    and selecting hyperparameters.
+  * Identify relevant ethical and social considerations when deploying a
+    supervised learning or representation learning method into society,
+    including fairness to different individuals or subgroups.
+  * Describe basic dimensionality reduction and recommendation system
+    algorithms.
+
+
+    Prerequisites
+
+*Programming*: Students should be comfortable with writing non-trivial
+programs from scratch (e.g., CS 15 or equivalent). We will use Python, a
+popular language for ML applications that is also beginner friendly.
+
+Please consult our Python Setup Instructions <https://www.cs.tufts.edu/
+cs/135/2026f/setup_python_env.html> page to setup a Python environment
+for CS 135.
+
+By the completion of the first homework (HW0 <https://www.cs.tufts.edu/
+cs/135/2026f/hw0.html>), students will be expected to do the following
+without much help:
+
+  * Load and transform datasets with numpy <https://www.numpy.org/>
+  * Perform vector mathematical operations in numpy <https://
+    www.numpy.org/> (computing inner products, multiplying matrices,
+    inverting matrices, etc.)
+  * Create line plots in matplotlib <https://matplotlib.org/>
+
+*Mathematics:* Students should be familiar with reading, writing, and
+understanding math that involves multivariate calculus and linear
+algebra. Essential concepts that we'll assume students understand well
+include
+
+  * calculus: *derivatives* and the *chain rule*
+  * linear algebra: *vectors*, *matrices*, *matrix multiplication*, and
+    *matrix inversion*
+
+Prior exposure to probability theory will occasionally be useful as
+well. See our Math Self-Study Resources <https://www.cs.tufts.edu/
+cs/135/2026f/resources.html#math> for more details and helpful pointers
+to materials to self-study.
+
+With instructor permission, diligent students who are lacking in a few
+of the useful (but not essential) areas will hopefully be able to catch-
+up on core concepts via self study and thus still be able to complete
+the course effectively.
+
+
+    Textbooks
+
+We will regularly use several textbooks available for free online
+(either in browser or via downloadable PDFs):
+
+  * Introduction to Statistical Learning, with Applications in Python
+    <https://www.statlearning.com/> by Gareth James, Daniela Witten,
+    Trevor Hastie, Robert Tibshirani, and Jonathan Taylor. 2023. [PDF
+    <https://hastie.su.domains/ISLP/ISLP_website.pdf.download.html>]
+  * Machine Learning - A First Course for Engineers and Scientists
+    <https://smlbook.org/> by Andreas Lindholm, Niklas Wahlström,
+    Fredrik Lindsten, and Thomas B. Schön, 2022. [PDF <https://
+    smlbook.org/book/sml-book-draft-latest.pdf>]
+  * Deep Learning <https://www.deeplearningbook.org/> by Ian Goodfellow,
+    Yoshua Bengio, and Aaron Courville. MIT Press, 2016.
+  * Elements of Statistical Learning: Data Mining, Inference, and
+    Prediction <https://web.stanford.edu/~hastie/ElemStatLearn/> by
+    Trevor Hastie, Robert Tibshirani, and Jerome Friedman. 2nd Edition,
+    Springer, 2009. Corrected 12th printing, 2017. [PDF <https://
+    hastie.su.domains/ElemStatLearn/download.html>]
+
+> /We are grateful to these textbook authors for making these resources
+available for free./
+
+
+    Class Format for Fall 2026
+
+Classes are synchronous and in person. Classes will not be recorded.
+
+As of end of first day of class we will expect students to be signed up
+on Piazza. This is how we will communicate any changes to the course
+meeting locations with you. If you have not heard otherwise, expect
+course meetings and office hours to be in person in their usual locations.
+
+
+      Attendance
+
+Participation in class is /strongly/ encouraged, as you will get hands-
+on practice with material and have a chance to ask questions of the
+instructor and TAs, as well as your peers.
+
+We do not require attendance at any class or track attendance.
+
+Instructional material (readings, notes, and videos) will be released on
+the Schedule pages in advance, under "Do Before Class". Students are
+expected to prepare their understanding of these materials before each
+class meeting.
+
+
+      What will we do in class
+
+Each synchronous class session will occur at the scheduled time.
+
+Before each class, you are expected to complete the "Do Before Class"
+activities posted on the Schedule pages. These include textbook readings
+as well as (sometimes) prerecorded videos. You should also download any
+relevant in-class demo notebooks to prepare.
+
+We will strive to create an exciting, highly interactive classroom, with
+lots of opportunities for students to ask questions and get feedback
+from the professor, TAs, and peers.
+
+Each student is responsible for shaping this environment: please
+participate actively and respectfully!
+
+
+      What will we do outside of class?
+
+Here are the primary deliverables in the course:
+
+10 homework assignments
+
+  * Instructions: assignments.html#homeworks <https://www.cs.tufts.edu/
+    cs/135/2026f/assignments.html#homeworks>
+  * Due dates are posted on the Schedule pages.
+  * Code will be evaluated by an autograder on Gradescope
+  * PDF Reports (figures and short answers) will be evaluated by TA graders
+
+2 projects: open-ended programming challenges
+
+  * Instructions: assignments.html#projects <https://www.cs.tufts.edu/
+    cs/135/2026f/assignments.html#projects>.
+  * Due dates are posted on the Schedules pages
+  * Submissions will be posted to leaderboard on Gradescope
+  * PDF Reports (detailed descriptions of process and conclusions) will
+    be evaluated by TA graders
+
+2 exams: midterm and final
+
+  * Dates are posted on the Schedule pages
+  * You will be given 60 minutes for the midterm and 90 minutes for the
+    final.
+  * Think of these as 'practice interviews' for an ML position in industry
+
+
+    Late work Policy
+
+
+      Homeworks and lateness
+
+Each student will have 9 late tokens (= 9 late days) to use throughout
+the semester across homeworks HW1-HW9. *No late hours may be used on HW0
+or on any project.*
+
+You may spend up to 4 tokens on any assignment and still receive full
+credit. Because most assignments will be due Wednesday night at 11:59pm
+ET, you can submit by the following Sunday at 11:59pm ET.
+
+This late work deadline is key to our classroom goals. It allows graders
+to get work back to you quickly, while also allowing us to discuss
+solutions during the following week. The timestamp recorded on
+Gradescope will be official.
+
+Beyond your allowance of 9 late tokens, zero credit will be awarded
+except in cases of truly unforeseen exceptional circumstances (e.g.
+family emergency, medical emergency). Students with exceptional
+circumstances should contact the instructor asap to make other arrangements.
+
+
+      Projects and lateness
+
+Projects are open-ended and involve working with peers on significant
+code implementation and written reports. Because many "solutions" are
+possible, we will strive to be flexible, while still incentivizing
+students to turn in high-quality work on time so we can grade in a
+timely manner.
+
+Projects require /significant/ work. Please start early (at least 2
+weeks before deadline) and make a careful plan with your group.
+
+Projects turned in by the posted due date will be eligible for up to
+100% of the points. Projects may be turned in up to 4 days late, with
+each late day reducing your maximum score on the assignment by 5
+percent, to 80% if turned in 4 days late.
+
+Students with unforeseen and exceptional circumstances may contact the
+instructor to make other arrangements. Without explicit instructor
+approval for an extension beyond four days, we may score your project
+zero total points.
+
+
+      Exams and lateness
+
+Exams must occur on the assigned date.
+
+Students with unforeseen and exceptional circumstances may contact the
+instructor to make other arrangements (likely in the form of a makeup
+oral exam).
+
+
+    Workload
+
+Each week, you should expect to spend about 10-15 hours on this class.
+
+Here's our recommended break-down of how you'll spend time each week:
+
+  * 1.25 hr / wk preparation before Tue class (reading, lecture videos)
+  * 1.25 hr / wk active participation in Tue class
+  * 1.25 hr / wk preparation before Thu class (reading, lecture videos)
+  * 1.25 hr / wk active participation in Thu class
+  * 6.00 hr / wk on homework / project / exam prep, whichever is due next
+
+This totals to 12.00 hr / wk
+
+Typically, by assignment
+
+  * HWs will (usually) be released Thursday morning and are due
+    Wednesday night the following week. We expect about 5 hours are needed.
+  * For each Project you are given several weeks. We expect about 15
+    hours are needed from each team member.
+
+
+    Grading
+
+Each component (HW, exam, etc.) will be graded with a numerical score
+between 0 and 100%.
+
+Final grades will be computed via the following weighted average:
+
+  * 30% Homeworks (Your lowest homework score is dropped, and the
+    remaining 9 homeworks are weighted equally)
+  * 30% Projects (A and B weighted equally)
+  * 20% midterm exam
+  * 20% final exam
+
+When assigning grades, the following numerical scale will be used:
+
+  * 0.93-1.00 : A
+  * 0.90-0.93 : A-
+  * 0.87-0.90 : B+
+  * 0.83-0.87 : B
+  * 0.80-0.83 : B-
+  * 0.77-0.80 : C+
+  * 0.73-0.77 : C
+  * 0.70-0.73 : C-
+  * 0.67-0.70 : D+
+  * 0.63-0.67 : D
+  * 0.60-0.63 : D-
+  * 0.6 or below : F
+
+Any rounding up will be at the instructor's discretion, as will the
+highest possible grade of "A+".
+
+
+    Collaboration Policy
+
+Our ultimate goal is for each student to fully understand the course
+material.
+
+For exams, all work must be done individually, with no collaboration
+with others whatsoever.
+
+For homeworks and projects, we have the following policy for student work.
+
+    You must write anything that will be turned in -- all code and all
+    written solutions -- *on your own* without help from others. You may
+    not share any code or solutions with others, regardless of if they
+    are enrolled in the class or not.
+
+    We do encourage high-level interaction with your classmates. /After/
+    you have spent at least 10 minutes thinking about the problem on
+    your own, you may verbally discuss assignments with others in the
+    class. You may work out solutions together on whiteboards, laptops,
+    or other media, but you are not allowed to take away /any/ written
+    or electronic information from joint work sessions with others. No
+    notes, no diagrams, and no code. Emails, text messages, and other
+    forms of virtual communication also constitute “notes” and should
+    not be used preparing solutions.
+
+    When preparing your solutions, you may always consult textbooks,
+    materials on the course website, or existing content on the web for
+    general background knowledge. However, you cannot ask for answers
+    through any question answering websites such as (but not limited to)
+    Quora, StackOverflow, etc. If you see any material having the same
+    problem and providing a solution, you cannot check or copy the
+    solution provided. If general-purpose material was helpful to you,
+    please cite it in your solution.
+
+    RE: AI assistive technologies such as ChatGPT:
+
+      * For homeworks, you cannot use any AI assistance at all.
+      * For open-ended projects, you may use such technologies to
+        "automate the boring stuff" in terms of code development, but
+        the high-level plan and vision for the project should be yours.
+        You are expected to fully understand any code you use. You
+        should write every word of your report yourself (no AI-assisted
+        writing). Your report should disclose all steps that involved AI
+        assistance.
+
+For homeworks, which are intended to be done individually, please
+interpret "others" as as anyone else, whether in the class or not.
+
+For project work intended to be done in small teams, please interpret
+"others" above as anyone not on your team.
+
+Remember, you are responsible for everything that you (or your team)
+hands in. You should understand it and be able to answer questions about
+it, if asked. We will not hesitate to refer cases we suspect violate
+this policy to the appropriate disciplinary authorities at Tufts.
+
+
+      Required Collaboration Statement
+
+Along with all submitted work, you will fill out a short form declaring
+the names of /any/ others you got help from, and in what way you worked
+them (discussed ideas, debugged math, team coding). Turning in this form
+will certify your compliance with this policy.
+
+Along with all submitted /small team/ work, you will fill out a short
+form describing how the team collaborated and divided the work. All team
+members must contribute significantly to the solution. We may
+occasionally check in with some teams to ascertain that everyone in the
+group was participating in accordance with this policy, and may adjust
+grading accordingly if severe violations are discovered.
+
+
+      Piazza & Collaboration
+
+When using the Piazza forum, you should be aware of the policies
+previously mentioned while post posting questions and providing answers.
+Questions may be posted as either private (viewable only by yourself and
+course staff) or public (additionally viewable by all students for the
+course registered on Piazza).
+
+Some issues warrant *public* questions and responses, such as:
+misconceptions or clarifications about the instructions, conceptual
+questions, errors in documentation, etc.
+
+Some issues are better with *private* posts, including: debugging
+questions that include extensive amounts of code, questions that reveal
+a portion of your solution, etc.
+
+Please use your best judgment when selecting private vs. public. If in
+doubt, make it private. Staff may later convert a post public if
+appropriate.
+
+
+      External Software
+
+Each assignment will provide specific instructions about which open-
+source machine learning packages (such as scikit-learn, autograd,
+tensorflow, pytorch, etc.) you are allowed to use.
+
+If you are allowed to use a package, there are two caveats:
+
+*Do not use a tool blindly*: You are expected to show a deep
+understanding of any method you apply, as demonstrated by your writeup.
+
+*Beware of autograder requirements*: If the problem requires you to
+submit code to an autograder, we will need to run the code using only
+the prescribed default software environment. Any packages not in the
+prescribed environment will cause errors and lead to poor grades.
+
+
+    Academic Integrity Policy
+
+This course will strictly follow the Academic Integrity Policy of Tufts
+University. Students are expected to finish course work independently
+when instructed, and to acknowledge all collaborators appropriately when
+group work is allowed. Submitted work should truthfully represent the
+time and effort applied.
+
+Please refer to the Academic Integrity Policy at the following URL:
+https://students.tufts.edu/community-standards/get-help/academic-
+integrity <https://students.tufts.edu/community-standards/get-help/
+academic-integrity>
+
+
+    Accessibility
+
+Tufts and the instructor of CS 135 strive to create a learning
+environment that is welcoming students of all backgrounds and abilities.
+Respect is demanded at all times throughout the course. Participation is
+not only /required/, it is expected that everyone in the course is
+treated with dignity and respect. We realize everyone comes from a
+different background with different experiences and abilities. Our
+knowledge will always be used to better everyone in the class.
+
+If you have a disability that requires reasonable accommodations, please
+contact the Student Accessibility Services office at
+Accessibility@tufts.edu <mailto:Accessibility@tufts.edu> or 617-627-4539
+to make an appointment with an SAS representative to determine
+appropriate accommodations. Please be aware that accommodations cannot
+be enacted retroactively, making timeliness a critical aspect for their
+provision.
+
+Please see the detailed accessibility policy at the following URL:
+https://students.tufts.edu/health-wellness/health-service/our-services/
+support-services-and-policies <https://students.tufts.edu/health-
+wellness/health-service/our-services/support-services-and-policies>
+
+If you feel uncomfortable or unwelcome for any reason, please talk to
+your instructor so we can work to make things better. If you feel
+uncomfortable talking to members of the teaching staff, consider
+reaching out to your academic advisor, the department chair, or your dean.
+
+MIT License / Source on github <https://github.com/tufts-ml/
+tufts_ml_website> / Powered by Pelican <https://github.com/getpelican/
+pelican> / ✨ <https://github.com/nairobilug/pelican-alchemy>
+
