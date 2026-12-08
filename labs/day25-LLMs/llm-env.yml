@@ -10,7 +10,7 @@ dependencies:
   - scikit-learn
   - pip
   - pip:
-    - langchain
+    - langchain-text-splitters
     - openai
     - pdfminer.six
     - pydantic
